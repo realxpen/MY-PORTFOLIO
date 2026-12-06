@@ -82,7 +82,7 @@ const projects = [
     tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Engineering'], categories: ['products', 'research'], status: 'Assessment project',
     role: 'Engineering assessment', repo: 'https://github.com/realxpen/CareSlot', demo: '',
     wide: false, art: 'careslot'
-  }
+  },
   {
     id: 'commonsgate', number: '13', name: 'CommonsGate', subtitle: 'Consent. Governance. Accountability.',
     description: 'A community data-governance prototype exploring how consent decisions, revocation and transparent review can give people and communities more meaningful control over how information is accessed and used. The v0.2 repository includes a governance validation toolkit, implementation and tests. External stakeholder evaluation and real-world validation remain outstanding.',
