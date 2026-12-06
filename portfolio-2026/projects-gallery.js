@@ -1,7 +1,7 @@
 const projects = [
   {
     id: 'hustle', number: '01', name: 'Hustle', subtitle: 'The Economy of You',
-    description: 'I'm developing Hustle as a discovery and service-booking ecosystem that helps skilled individuals connect with people who need their services. Recent engineering has focused on private service discovery, protected media, authorization boundaries and isolated acceptance-testing environments. I'm taking a controlled approach to introducing marketplace functionality, with an emphasis on reliability, privacy and safe product activation. Hustle remains under active development, with internal engineering milestones kept separate from public rollout.',
+    description: 'I’m developing Hustle as a discovery and service-booking ecosystem that helps skilled individuals connect with people who need their services. Recent engineering has focused on private service discovery, protected media, authorization boundaries and isolated acceptance-testing environments. I’m taking a controlled approach to introducing marketplace functionality, with an emphasis on reliability, privacy and safe product activation. Hustle remains under active development, with internal engineering milestones kept separate from public rollout.',
     tags: ['React Native', 'NestJS', 'PostgreSQL', 'Product Strategy'], categories: ['products'], status: 'In development',
     role: 'Founder · Product & engineering', repo: 'https://github.com/realxpen/hustle-economy-of-you',
     demo: '', wide: true, art: 'hustle'
