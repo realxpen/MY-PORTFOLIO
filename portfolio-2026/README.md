@@ -10,7 +10,7 @@ The deployed site lives in `portfolio-2026/public/`, mirrored byte-for-byte by s
 | --- | --- | --- |
 | `/` | Editorial studio introduction, three featured projects, selected journal note, current interests | Project deep links, page links, keyboard search |
 | `/projects/` | Catalog of all 14 authentic projects and prototypes | Search, filters, full project inspection dialog, demo/source links |
-| `/journal/` | Fifteen authentic founder/engineering/learning notes | Topic filters, search, desktop two-pane paper reader, mobile native expandable notes, deep links |
+| `/journal/` | Sixteen authentic founder/engineering/learning notes | Topic filters, search, desktop two-pane paper reader, mobile native expandable notes, deep links |
 | `/now/` | Dated overview of the current work and learning | Contextual links into projects and journal |
 | `/about/` | Biography, background, contacts and the AED method | Direct contact and public social profiles |
 
