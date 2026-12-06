@@ -57,7 +57,7 @@ assert(gallery.includes("id: 'careslot'") && gallery.includes("status: 'Assessme
 assert(read('workspace.js').includes('/projects/#inspect-careslot'),'CareSlot global search entry missing');
 assert(!gallery.includes("id: 'fintech-redesign'") && !gallery.includes('Fintech UI Lab'),'Removed Fintech UI Lab project must remain absent');
 assert(!read('workspace.js').includes('/projects/#inspect-fintech-redesign'),'Removed project must not appear in global search');
-assert(read('projects/index.html').includes('14 authored projects'),'Project count must reflect 12 entries');
+assert(read('projects/index.html').includes('14 authored projects'),'Project count must reflect 14 entries');
 for(const path of ['studio-nav.js','workspace.js','projects-gallery.js','journal.js']) {
   new Script(read(path),{filename:path});
 }
