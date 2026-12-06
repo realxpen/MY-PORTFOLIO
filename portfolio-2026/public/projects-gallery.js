@@ -83,6 +83,18 @@ const projects = [
     role: 'Engineering assessment', repo: 'https://github.com/realxpen/CareSlot', demo: '',
     wide: false, art: 'careslot'
   }
+  {
+    id: 'commonsgate', number: '13', name: 'CommonsGate', subtitle: 'Consent. Governance. Accountability.',
+    description: 'A community data-governance prototype exploring how consent decisions, revocation and transparent review can give people and communities more meaningful control over how information is accessed and used. The v0.2 repository includes a governance validation toolkit, implementation and tests. External stakeholder evaluation and real-world validation remain outstanding.',
+    tags: ['Data Governance', 'Privacy', 'Consent Management', 'TypeScript'], categories: ['products', 'research'], status: 'Prototype · v0.2',
+    role: 'Independent project', repo: 'https://github.com/realxpen/commonsgate', demo: '', wide: false, art: 'commonsgate'
+  },
+  {
+    id: 'wayproof', number: '14', name: 'Wayproof', subtitle: 'Know what to expect before you go.',
+    description: 'An early-stage practical place-intelligence concept exploring how people can learn about accessibility, facilities and current conditions before visiting a location. The application foundation has been initialized; end-to-end validation, dependable place data and community feedback remain future work.',
+    tags: ['Place Intelligence', 'Accessibility', 'Product Design', 'Pi Network'], categories: ['products', 'research'], status: 'Early development',
+    role: 'Independent project', repo: 'https://github.com/realxpen/wayproof', demo: '', wide: false, art: 'wayproof'
+  },
 ];
 
 
